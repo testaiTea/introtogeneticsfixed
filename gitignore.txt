@@ -1,0 +1,21 @@
+
+- **`script.js`** contains two parts:
+  1. `const testsData = { ... }` — the full question bank
+  2. Application logic — rendering, scoring, progress, hint/explain toggles
+- Questions are stored as plain objects, so adding or editing tests is a matter of editing the `testsData` object.
+
+---
+
+## Running Locally
+
+No build step required. Either:
+
+1. **Double-click `index.html`** — it will open in your default browser.
+2. *(Optional)* Serve it locally if you want a proper `http://` origin:
+
+   ```bash
+   # Python 3
+   python -m http.server 8000
+
+   # or Node.js
+   npx serve .
